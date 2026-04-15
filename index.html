@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paystack Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-[#0b2f47] to-[#06243a] min-h-screen flex items-center justify-center px-4">
+
+  <div class="text-center w-full max-w-md">
+
+    <!-- Logo -->
+    <div class="flex justify-center mb-6 md:mb-8">
+      <div class="flex items-center gap-2">
+        <div class="space-y-1">
+          <div class="w-6 h-1 bg-cyan-400 rounded"></div>
+          <div class="w-6 h-1 bg-cyan-400 rounded"></div>
+          <div class="w-6 h-1 bg-cyan-400 rounded"></div>
+        </div>
+        <h1 class="text-white text-2xl md:text-3xl font-semibold">paystack</h1>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="bg-white w-full rounded-md shadow-2xl p-6 sm:p-8 md:p-10">
+
+      <h2 class="text-gray-500 tracking-wider text-xs sm:text-sm mb-6">
+        SIGN IN TO YOUR ACCOUNT
+      </h2>
+
+      <!-- Email -->
+      <input type="email" placeholder="Email address"
+        class="w-full border border-gray-200 rounded-md px-4 py-3 mb-4 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-green-400">
+
+      <!-- Password -->
+      <div class="relative mb-6">
+        <input id="password" type="password" placeholder="Password"
+          class="w-full border border-gray-200 rounded-md px-4 py-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-green-400">
+
+        <!-- Toggle Button -->
+        <button type="button" onclick="togglePassword()"
+          class="absolute right-3 top-3 text-gray-400 hover:text-gray-600 text-sm">
+          <span id="eyeText">Show</span>
+        </button>
+      </div>
+
+      <!-- Button -->
+      <button class="w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 rounded-md transition duration-300 text-sm sm:text-base">
+        Sign in
+      </button>
+
+      <!-- Links -->
+      <div class="mt-6 space-y-3 text-xs sm:text-sm">
+        <p class="text-blue-600 hover:underline cursor-pointer">Sign in with passkey</p>
+        <p class="text-blue-600 hover:underline cursor-pointer">Sign in with Single Sign-On (SSO)</p>
+      </div>
+    </div>
+
+    <!-- Bottom Links -->
+    <div class="text-gray-300 text-xs sm:text-sm mt-6 space-y-1">
+     <p class="text-gray-300 text-sm mt-6">
+  New to Paystack?
+  <a href="signup.html" class="text-white hover:underline">Sign up</a>
+</p>
+      <p class="cursor-pointer hover:underline">Forgot your password?</p>
+    </div>
+
+  </div>
+
+ 
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Paystack Account</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-[#0b2f47] to-[#06243a] min-h-screen flex items-center justify-center px-4">
+
+  <div class="w-full max-w-md text-center">
+
+    <!-- Logo -->
+    <div class="flex justify-center mb-6">
+      <h1 class="text-white text-2xl font-semibold">paystack</h1>
+    </div>
+
+    <!-- Card -->
+    <div class="bg-white rounded-md shadow-2xl p-6 sm:p-8">
+
+      <h2 class="text-gray-500 text-xs tracking-wider mb-5">
+        CREATE YOUR ACCOUNT
+      </h2>
+
+      <!-- Country -->
+      <div class="text-left mb-3">
+        <label class="text-xs text-gray-500">Country</label>
+        <select class="w-full border rounded-md px-3 py-2 mt-1">
+          <option>Nigeria</option>
+        </select>
+      </div>
+
+      <input type="text" placeholder="Business name" class="input">
+      <input type="text" placeholder="First name" class="input">
+      <input type="text" placeholder="Last name" class="input">
+      <input type="email" placeholder="Email address" class="input">
+      <input type="text" placeholder="Phone number" class="input">
+
+      <!-- Password -->
+      <div class="relative mb-4">
+        <input id="password" type="password" placeholder="Password"
+          class="input pr-16">
+        <button onclick="togglePassword()" type="button"
+          class="absolute right-3 top-2 text-gray-400 text-sm">
+          <span id="eyeText">Show</span>
+        </button>
+      </div>
+
+      <!-- Business type -->
+      <div class="text-left text-xs text-gray-500 mb-4">
+        <p class="mb-2">What type of business do you own?</p>
+
+        <label class="flex items-start gap-2 mb-2">
+          <input type="radio" name="biz">
+          <span><b>Starter Business</b><br>
+          I'm testing my ideas with a small audience.</span>
+        </label>
+
+        <label class="flex items-start gap-2">
+          <input type="radio" name="biz">
+          <span><b>Registered Business</b><br>
+          I'm running a business at scale, registered and licensed.</span>
+        </label>
+      </div>
+
+      <!-- Developer -->
+      <div class="text-left text-xs text-gray-500 mb-5">
+        <p class="mb-2">Are you a software developer?</p>
+        <label class="mr-3"><input type="radio" name="dev"> Yes</label>
+        <label class="mr-3"><input type="radio" name="dev"> No</label>
+        <label><input type="radio" name="dev"> I'm not sure</label>
+      </div>
+
+      <!-- Button -->
+      <button class="w-full bg-green-500 hover:bg-green-600 text-white py-3 rounded-md font-semibold">
+        Create my account
+      </button>
+
+      <!-- Terms -->
+      <p class="text-[11px] text-gray-400 mt-4">
+        By clicking Create your account, you agree to Paystack terms and privacy policy.
+      </p>
+
+    </div>
+
+   <p class="text-gray-300 text-sm mt-6">
+  Already have an account?
+  <a href="monday13th.html" class="text-white hover:underline">Sign in</a>
+</p>
+
+  </div>
+
+  <!-- Reusable Input Style -->
+  <style>
+    .input{
+      width:100%;
+      border:1px solid #e5e7eb;
+      border-radius:6px;
+      padding:10px;
+      margin-bottom:12px;
+      font-size:14px;
+    }
+  </style>
+
+ 
+
+</body>
+</html>
